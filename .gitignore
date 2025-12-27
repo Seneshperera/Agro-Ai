@@ -1,0 +1,12 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# React
+node_modules/
+build/
+.env
+
+# Large Models (Optional but recommended if file is >50MB)
+# *.joblib
